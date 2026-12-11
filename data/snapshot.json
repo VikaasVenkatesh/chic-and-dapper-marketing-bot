@@ -1,0 +1,1123 @@
+{
+  "summary": {
+    "runs": 1,
+    "posts": 0,
+    "drafts": 0,
+    "spend": 0,
+    "market": "McKinney · Frisco · Allen · Prosper · Little Elm · Plano (Collin County, TX)"
+  },
+  "runs": [
+    {
+      "run_id": "run-2026-12-10",
+      "started_at": "2026-12-10T20:25:08",
+      "posts_collected": 0,
+      "est_cost_usd": 0.0,
+      "est_input_tokens": 0,
+      "est_output_tokens": 0
+    }
+  ],
+  "patterns": {
+    "run_id": null,
+    "posts_studied": 0,
+    "summary": "No pattern report yet.",
+    "patterns": {}
+  },
+  "drafts": {
+    "run_id": null,
+    "listings": {}
+  },
+  "trends": [
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "olcg stain removal toothpaste",
+      "value": 61200
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "olcg toothpaste",
+      "value": 61200
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "haldiram frisco",
+      "value": 49550
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "sabyasachi lehenga price",
+      "value": 33450
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "1 hour dry cleaners near me",
+      "value": 22550
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "persian rug pet stain removal",
+      "value": 20450
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "red wine stain removal clothes dried",
+      "value": 19000
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "sunshine dry cleaners",
+      "value": 18800
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "dry cleaners keller",
+      "value": 17000
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "frisco christmas lights",
+      "value": 15850
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "blood stain removal from clothes",
+      "value": 15500
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "oriental rug pet stain removal",
+      "value": 13750
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "grape juice stain removal",
+      "value": 12700
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "cancan under lehenga",
+      "value": 10550
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "home for the holidays mckinney",
+      "value": 10550
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "good and proper mckinney",
+      "value": 7550
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "rising",
+      "query": "indian wedding attire for female guests",
+      "value": 7300
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "cranberry stain removal",
+      "value": 6600
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "diy dry cleaning at home",
+      "value": 4950
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "mckinney christmas festival",
+      "value": 3950
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "wool rug pet stain removal",
+      "value": 2950
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "affordable dry cleaners near me",
+      "value": 2350
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "downtown mckinney christmas",
+      "value": 2000
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "merry main street frisco",
+      "value": 1850
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "light park frisco",
+      "value": 1650
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "fast dry cleaners near me",
+      "value": 1600
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "the light park frisco",
+      "value": 1100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "saree stories by midhila",
+      "value": 1000
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "mckinney christmas market",
+      "value": 900
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "mckinney drive in theater",
+      "value": 900
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "ac hotel mckinney",
+      "value": 800
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "tin star mckinney",
+      "value": 700
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "bronx slice frisco",
+      "value": 600
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "mckinney planetarium",
+      "value": 550
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "frisco lights",
+      "value": 500
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "frisco bowl 2026",
+      "value": 450
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "keans dry cleaning",
+      "value": 400
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "one day dry cleaning near me",
+      "value": 400
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "frisco football classic",
+      "value": 400
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "rising",
+      "query": "mckinney tree lighting 2026",
+      "value": 400
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "canada goose dry cleaning",
+      "value": 350
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "rising",
+      "query": "frisco lone star football",
+      "value": 350
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "youngs dry cleaning",
+      "value": 250
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "nauvari saree",
+      "value": 250
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "rising",
+      "query": "pet stain and odor removal",
+      "value": 250
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "vani vats lehenga",
+      "value": 200
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "yahya saree",
+      "value": 170
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "highpoint dry cleaners",
+      "value": 140
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "roborock f25 steam wet & dry vacuum with steam and high temperature self cleaning",
+      "value": 140
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "what is dry cleaning and how does it work",
+      "value": 140
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "cedar and pine lehenga",
+      "value": 140
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "zaira saree",
+      "value": 140
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "rimple and harpreet lehenga",
+      "value": 130
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "rising",
+      "query": "kim kardashian indian wedding",
+      "value": 120
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "how do dry cleaners clean clothes",
+      "value": 110
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "how long do dry cleaners take",
+      "value": 110
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "harts dry cleaning",
+      "value": 110
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "rising",
+      "query": "indian billionaire wedding",
+      "value": 110
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "navy blue lehenga",
+      "value": 110
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "1 day dry cleaners near me",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "burgundy lehenga",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "samyakk saree",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "what does dry cleaning do",
+      "value": 90
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "baluchari saree",
+      "value": 90
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "predraped saree",
+      "value": 90
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "rising",
+      "query": "tide dry cleaners near me",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "rising",
+      "query": "same day dry cleaners near me",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "rising",
+      "query": "indian wedding outfits for men",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "rising",
+      "query": "traditional indian wedding dress",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "bandhani lehenga",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "wedding lehenga for bride",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "patan patola saree",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "patola saree",
+      "value": 80
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "rising",
+      "query": "papa dont preach lehenga",
+      "value": 70
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "rising",
+      "query": "saree ke fall sa",
+      "value": 70
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "rising",
+      "query": "indian wedding outfits",
+      "value": 40
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "dry cleaners near me",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "dry cleaning near me",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco tx",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "indian wedding dress",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "indian lehenga",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney tx",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "silk saree",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "carpet stain removal",
+      "value": 100
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "saree blouse",
+      "value": 94
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "pet stain removal",
+      "value": 92
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "wedding lehenga",
+      "value": 89
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "lehenga choli",
+      "value": 75
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "indian saree",
+      "value": 74
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "what is dry cleaning",
+      "value": 67
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "stain removal clothes",
+      "value": 67
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "indian wedding dresses",
+      "value": 66
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "lehenga saree",
+      "value": 64
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "oil stain removal",
+      "value": 63
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "bridal lehenga",
+      "value": 62
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "lehenga dress",
+      "value": 62
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "indian wedding attire",
+      "value": 49
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "lehenga for wedding",
+      "value": 49
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "lehenga for women",
+      "value": 49
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "grease stain removal",
+      "value": 49
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "south indian wedding",
+      "value": 48
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "stain removal toothpaste",
+      "value": 48
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "indian wedding outfit",
+      "value": 46
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "green lehenga",
+      "value": 45
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "lehenga",
+      "kind": "top",
+      "query": "pink lehenga",
+      "value": 45
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco texas",
+      "value": 44
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "indian wedding saree",
+      "value": 44
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "indian wedding outfits",
+      "value": 43
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "traditional indian wedding",
+      "value": 42
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney texas",
+      "value": 42
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "green saree",
+      "value": 40
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "red saree",
+      "value": 40
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "teeth stain removal",
+      "value": 40
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "black saree",
+      "value": 39
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "blue saree",
+      "value": 38
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "coffee stain removal",
+      "value": 37
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "pink saree",
+      "value": 36
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "wedding saree",
+      "value": 36
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "dry cleaning cost",
+      "value": 34
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "home dry cleaning",
+      "value": 34
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "what to wear to indian wedding",
+      "value": 32
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "saree",
+      "kind": "top",
+      "query": "white saree",
+      "value": 32
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "ink stain removal",
+      "value": 32
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "indian wedding",
+      "kind": "top",
+      "query": "indian wedding venues",
+      "value": 31
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "stain removal",
+      "kind": "top",
+      "query": "pet stain and odor removal",
+      "value": 28
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "dry cleaning service",
+      "value": 26
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco isd",
+      "value": 26
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "cleaners near me",
+      "value": 23
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "dry cleaners near me",
+      "value": 23
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "dry cleaning machine",
+      "value": 23
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "how long does dry cleaning take",
+      "value": 22
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaning",
+      "kind": "top",
+      "query": "dry cleaning services",
+      "value": 20
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco weather",
+      "value": 12
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney airport",
+      "value": 12
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "universal frisco",
+      "value": 11
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney isd",
+      "value": 10
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney weather",
+      "value": 10
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "same day dry cleaners",
+      "value": 9
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco high school",
+      "value": 9
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco football",
+      "value": 8
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "pga frisco",
+      "value": 8
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco library",
+      "value": 7
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney downtown",
+      "value": 7
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney high school",
+      "value": 7
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "tide dry cleaners",
+      "value": 6
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "frisco",
+      "kind": "top",
+      "query": "frisco isd calendar",
+      "value": 6
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "city of mckinney",
+      "value": 6
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "dry cleaners houston",
+      "value": 5
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "same day dry cleaners near me",
+      "value": 5
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney falls",
+      "value": 5
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "dry cleaners austin",
+      "value": 4
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "dry cleaners dallas",
+      "value": 4
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "dry cleaning near me",
+      "value": 4
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "mckinney",
+      "kind": "top",
+      "query": "mckinney sso",
+      "value": 4
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "best dry cleaners near me",
+      "value": 3
+    },
+    {
+      "source": "google_trends",
+      "seed_term": "dry cleaners",
+      "kind": "top",
+      "query": "comet dry cleaners",
+      "value": 3
+    }
+  ]
+}
