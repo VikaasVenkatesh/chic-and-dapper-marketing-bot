@@ -34,6 +34,10 @@ content (locally) plus branded image cards. **Nothing is auto-posted.**
    (Instagram 4:5, Facebook, Pinterest, X).
 5. **Report.** A markdown digest per run and the dashboard snapshot.
 
+## Competitor watch (`data/competitors.json`)
+
+The dashboard has a competitor panel. It lists local cleaners (Top Hat, Saree Care Center, Comet, Tide Dallas, Hill Park, Bibbentuckers) with their followers, post counts and posting pace, what they're posting, and how much engagement it gets. Beside that are the best-performing saree-care posts in the niche, with likes and comments, plus a 7-point playbook for Chic & Dapper. Every number comes from public Instagram and Facebook pages and links to its source. The file is a hand-checked snapshot, last checked 2026-12-13. To refresh it, re-check the profiles and edit the JSON. It needs no API key.
+
 ## Campaigns (`config.CAMPAIGNS`)
 
 Saree pre-pleating · silk saree polishing and roll pressing · ethnic and wedding wear · business wear ·

@@ -3,7 +3,8 @@ Chic & Dapper Marketing Studio: trend dashboard + image-card server.
 
 A single-file Flask app that shows what people are searching for (sarees and
 wedding wear, garment care, Collin County life) from Google Trends, refreshed
-weekly, and renders branded image cards on demand. No API key needed: trends
+weekly, renders branded image cards on demand, and shows a competitor watch
+(data/competitors.json: what nearby firms post and how much engagement it gets). No API key needed: trends
 are free and the cards are drawn with Pillow. (The local pipeline in main.py can
 still write posts with Claude if ANTHROPIC_API_KEY is set; the dashboard doesn't.)
 
@@ -53,6 +54,18 @@ def api_trends():
     if request.args.get("quick"):
         return jsonify(trends_mod.quick_trends())
     return jsonify(trends_mod.live_trends())
+
+
+@app.get("/api/competitors")
+def api_competitors():
+    """Competitor watch: committed research snapshot (data/competitors.json)."""
+    import json
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "competitors.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            return jsonify(json.load(f))
+    except (OSError, ValueError):
+        return jsonify(competitors=[], benchmarks=[], playbook=[])
 
 
 @app.get("/api/cron/refresh")
@@ -157,6 +170,19 @@ PAGE = """
   .btn:disabled { opacity:.5; cursor:not-allowed; }
   .gen-card { background:var(--bg); border:1px solid var(--accent);
               border-radius:10px; padding:14px 16px; margin-top:14px; }
+  table.comp { width:100%; border-collapse:collapse; font-size:13px; }
+  table.comp th { text-align:left; color:var(--mut); font-weight:600; font-size:12px;
+                  text-transform:uppercase; letter-spacing:.03em; padding:6px 8px;
+                  border-bottom:1px solid var(--line); }
+  table.comp td { padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  table.comp td.n { text-align:right; white-space:nowrap; font-weight:650; }
+  .thr { border-radius:5px; padding:1px 7px; font-size:11px; font-weight:700; }
+  .thr.high { background:#7a2a2a; } .thr.medium { background:#7a5a1e; } .thr.low { background:#2f4a3a; }
+  .bar { height:8px; background:var(--accent); border-radius:4px; min-width:2px; }
+  .play { background:var(--bg); border-left:3px solid var(--accent); border-radius:6px;
+          padding:10px 14px; margin:8px 0; }
+  .play b { color:var(--accent2); }
+  a { color:var(--accent2); }
   @media (max-width:820px){ .cards{grid-template-columns:repeat(2,1fr);}
                             .grid2{grid-template-columns:1fr;} }
 </style>
@@ -165,7 +191,7 @@ PAGE = """
 <header>
   <h1>👔 Chic &amp; Dapper Marketing Studio</h1>
   <span class="market" id="market"></span>
-  <span class="refresh">Google Trends monitoring &amp; branded image cards · refreshed weekly</span>
+  <span class="refresh">Google Trends, competitor watch &amp; branded image cards · trends refreshed weekly</span>
 </header>
 <div class="wrap">
   <div class="cards" id="cards"></div>
@@ -174,6 +200,11 @@ PAGE = """
     <h2>📈 Trending searches: sarees, wedding wear, garment care, Collin County <span class="market" id="trendMeta">· Google Trends</span></h2>
     <p class="market" style="margin:-6px 0 12px">Rising = searches growing fastest right now (best post ideas). Top = the most-searched related terms (best keywords and hashtags). Grouped by topic; each topic shows its region (US = nationwide, US-TX = Texas, for McKinney, Frisco and local dry-cleaner searches).</p>
     <div id="trends"></div>
+  </div>
+
+  <div class="panel">
+    <h2>🔍 Competitor watch: what other firms post and how much motion it gets <span class="market" id="compMeta"></span></h2>
+    <div id="comp"></div>
   </div>
 
   <div class="panel">
@@ -236,8 +267,35 @@ async function load(){
   }
 
 }
-function esc(s){ return (s||'').replace(/[&<>]/g,
-  c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+async function loadComp(){
+  const d = await fetch('/api/competitors').then(r=>r.json()).catch(()=>({}));
+  const box = document.getElementById('comp'); if(!box) return;
+  const n = v => v==null ? '—' : (v>=1000 ? (v/1000).toFixed(v>=10000?0:1)+'K' : v);
+  const link = (u,t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : t;
+  document.getElementById('compMeta').textContent = d.updated_at ? `· public Instagram/Facebook data · checked ${d.updated_at}` : '';
+  const comps = d.competitors||[], bm = d.benchmarks||[], pb = d.playbook||[];
+  const maxL = Math.max(1, ...bm.map(b=>b.likes||0));
+  box.innerHTML = `
+    <div class="listing-h" style="margin-top:0">Local competitors</div>
+    <table class="comp"><tr><th>Firm</th><th>Threat</th><th style="text-align:right">Followers</th>
+      <th style="text-align:right">Posts</th><th>What they're doing</th><th>Motion</th></tr>
+    ${comps.map(c=>`<tr><td><b>${link(c.url, esc(c.name))}</b><br><span class="market">${c.handle?'@'+esc(c.handle)+' · ':''}${esc(c.area)}</span><br><span class="market">${esc(c.pace)}</span></td>
+      <td><span class="thr ${esc(c.threat)}">${esc(c.threat)}</span></td>
+      <td class="n">${n(c.followers)}</td><td class="n">${n(c.posts)}</td>
+      <td>${esc(c.doing)}</td><td>${link(c.proof_url, esc(c.motion))}</td></tr>`).join('')}
+    </table>
+    <div class="listing-h">What actually gets motion in this niche <span class="market">· likes / comments on real posts</span></div>
+    <table class="comp"><tr><th>Post</th><th style="width:28%">Likes</th><th style="text-align:right">Comments</th><th>Why it worked</th></tr>
+    ${bm.map(b=>`<tr><td>${link(b.url, esc(b.what))}<br><span class="market">@${esc(b.account)} · ${esc(b.kind)} · ${esc(b.date)}</span></td>
+      <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="width:${Math.max(1,Math.round(100*(b.likes||0)/maxL))}%"></div><b>${n(b.likes)}</b></div></td>
+      <td class="n">${n(b.comments)}</td><td>${esc(b.why)}</td></tr>`).join('')}
+    </table>
+    <div class="listing-h">What we can do: the Chic &amp; Dapper playbook</div>
+    ${pb.map((p,i)=>`<div class="play"><b>${i+1}. ${esc(p.move)}</b> <span class="tag">${esc(p.evidence)}</span><br>${esc(p.why)}</div>`).join('')}
+    <p class="market" style="margin-top:10px">${esc(d.method||'')}</p>`;
+}
+function esc(s){ return String(s??'').replace(/[&<>"]/g,
+  c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
 async function initImg(){
   const cfg = await fetch('/api/campaigns').then(r=>r.json());
@@ -267,6 +325,7 @@ async function initImg(){
 }
 
 initImg();
+loadComp();
 load();
 setInterval(load, 60000);
 </script>
