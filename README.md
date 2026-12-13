@@ -8,7 +8,7 @@ signature services are **saree pre-pleating** and **silk saree polishing and rol
 Built on the same framework as the Natural State Hideaways (Ryan), SevaX and SocialMediaAutoUpdate
 bots. It finds what people are searching for about sarees, wedding wear, garment care and local
 life in Collin County, turns those searches into post ideas and keywords, and writes ready-to-post
-content plus branded image cards. **Nothing is auto-posted.**
+content (locally) plus branded image cards. **Nothing is auto-posted.**
 
 ## What it does
 
@@ -83,7 +83,10 @@ name a `photo` in `data/photos/`), and `TREND_SEEDS` to track other searches.
 
 ## Hosted dashboard (Vercel)
 
-`vercel.json` routes everything to `api/index.py` and registers the weekly trend cron. Viewing the
-dashboard and trends is public. The Generate buttons need `ANTHROPIC_API_KEY` and
-`GENERATE_PASSWORD` set in the Vercel project (generation is password-gated and rate-limited).
-After a local run, commit and push `data/snapshot.json` to update the hosted drafts.
+Live at https://chic-and-dapper-bot.vercel.app. The dashboard is a trend tracker plus image cards and
+**needs no API key**: Google Trends is free and the cards are drawn with Pillow. `vercel.json` routes
+everything to `api/index.py` and registers the weekly trend cron (every Monday). Image cards are
+rate-limited per visitor. Pushing to `main` redeploys.
+
+Post writing with Claude is local only: set `ANTHROPIC_API_KEY` in `.env` and run `python main.py`;
+drafts land in the markdown digest in `output/`.
